@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>
+            Formulário de Pugs
+        </title>
+        <meta charset="UTF-8">
+        <meta name="autor" content="Brendon Franco">
+        <meta name="assunto" content="Formulário de pesquisa sobre pugs.">
+        <link rel="icon" href="favicon.webp">
+        <link rel="stylesheet" href="estilos.css" type="text/css">
+    </head>
+    <body>
+        <header>
+        <h1>Formulário</h1>
+            <nav aria-label="navegação primária">
+                <ul id="Lista">
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                <li>
+                    <a href="fotosDePug.html"></a>
+                </li>
+                
+                </ul>
+
+            </nav>
+            <hr>
+        </header>
+        <main>
+            <article id="Formulário">
+                <h2>Formulário de Pugs</h2>
+                <p>Responda essa pesquisa e nos ajude a entender mais sobre esses gordinhos lindos. </p>
+                <p>OBS: Se você quiser, pode anexar uma foto do seu pug para fazer parte da nossa galeria.</p>
+                <form action="https://formsubmit.co/cwbrendon@gmail.com" method="POST">
+                    <fieldset>
+                        <legend>
+                            Informações sobre seu pug
+                        </legend>
+                        <p>
+                        <label for="nomePug">Qual o nome do seu Pug?</label>
+                        <input type="text" name="nomePug" id="nomePug" placeholder="Theo" autocomplete="on" required autofocus >
+                        </p>
+                        <p>
+                            <label for="idadePug">Quantos pugs você tem?</label>
+                            <input type="number" name="idadePug" id="idadePug" min="1" max="30" step="1" value="1" required>
+                        </p>
+                        <p>Seu Pug passeia na rua ou só fica em casa?</p>
+                        <p>
+                            <input type="radio" name="casaRua" id="rua" value="rua"> <label for="rua">Passeia na rua</label>
+                        </p>
+                        <p>
+                            <input type="radio" name="casaRua" id="casa" value="casa"> <label for="casa">Fica em casa</label>
+                        </p>
+                        <p>
+                            Como é a personalidade do seu Pug?</p>
+                            <p><input type="checkbox" name="Personalidade" id="Manhoso"> <label for="Manhoso">Manhoso</label>
+
+                            </p>
+                        
+                            <p><input type="checkbox" name="Personalidade" id="Preguiçoso"> <label for="Preguiçoso">Preguiçoso</label>
+
+                            </p>
+                        
+                            <p><input type="checkbox" name="Personalidade" id="Arteiro"> <label for="Arteiro"> Arteiro</label>
+
+                            </p>
+                    
+                            <p><input type="checkbox" name="Personalidade" id="Calmo"> <label for="Calmo">Calmo</label>
+
+                            </p>
+                            <p><input type="checkbox" name="Personalidade" id="Espoleta"> <label for="Espoleta">Espoleta</label>
+
+                            </p>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Seu pug na nossa galeria</legend>
+                        <p>Anexe uma foto para nossa equipe adicionar na galeria</p>
+                        <input type="file" name="anexoFoto" id="anexoFoto">
+                        <p>
+                            <label for="mensagem">Legenda da foto</label>
+                        </p>
+                        <textarea name="mensagem" id="mensagem" cols="30" rows="10" placeholder="Insira a legenda da sua foto aqui"></textarea>
+                    </fieldset>
+                    <br>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Redefinir</button>
+                </form>
+
+            </article>
+            
+            <hr>
+        <p>
+            <a href="FormulárioGordinho.html">Voltar ao topo</a></p>
+        </main>
+        <footer>
+            <p>
+               &lt; &copy; Copyright Meu Pug Gordinho &gt;
+            </p>
+        </footer>
+    </body>
+</html> 

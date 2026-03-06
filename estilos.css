@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+html { 
+    font-family: "Roboto Mono", monospace;
+}
+h1 {
+    text-align: center;
+    color: brown; 
+}
+
+/* Menu de navegação */
+
+ nav {
+    text-align: center;
+ }
+
+ nav a{
+    color: #0a0a23;
+    text-decoration: none;
+ }
+nav a:hover {
+    background-color: #1b1b32;
+    color: aliceblue;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+ /* nav ul {
+    list-style: none;
+ } */
+
+#Lista { 
+    list-style: none;
+}
+
+#Lista li{ 
+    margin: 20px;
+}
+
+a {
+    color: #0a0a23;
+}
+
+a:hover {
+    color:aliceblue;
+    background-color:#1b1b32
+}
+
+#linkfoto:hover {
+background-color: white;
+}
+
+/* galeria */
+
+img { 
+    max-width: 300px;
+    height: auto;
+}   
+
+#galeria {
+    display: flex;
+    width: 50%;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+figcaption {
+    text-align: left;
+}
+
+@media (max-width: 650px){
+#galeria{
+    flex-direction: column;
+    align-items: center;
+}
+}
+
+/* rodapé */
+
+footer {
+    font-size: 0.75em;
+}
